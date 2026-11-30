@@ -13,4 +13,4 @@ https://134-209-206-182.sslip.io/
 
 
 Google Docs
-https://docs.google.com/document/d/14W0N-JsZXjW8-2dVz3zuELPhfcnEoeyJOSf6-01-oHI/edit?tab=t.0
+https://docs.google.com/document/d/14W0N-JsZXjW8-2dVz3zuELPhfcnEoeyJOSf6-01-oHI/edit?usp=sharing
