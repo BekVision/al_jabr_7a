@@ -9,3 +9,8 @@ https://github.com/dark-teal-coder/gitbook-PCEP-30-02-practice-test-compendium/b
 
 BlooDev
 https://134-209-206-182.sslip.io/
+
+
+
+Google Docs
+https://docs.google.com/document/d/14W0N-JsZXjW8-2dVz3zuELPhfcnEoeyJOSf6-01-oHI/edit?tab=t.0
